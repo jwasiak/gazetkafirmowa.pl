@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pl" data-theme="light">
+  <head>
+    <title>Gazetka firmowa</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="/css/site.css" />
+    <script type="module" src="/js/site.js"></script>
+  </head>
+  <body>
+    <section class="hero is-medium">
+      <div class="container">
+        <div class="hero-head">
+          <site-nav>
+            <nav class="navbar" role="navigation" aria-label="main navigation">
+              <div class="navbar-brand">
+                <button
+                  type="button"
+                  class="navbar-burger"
+                  aria-label="menu"
+                  aria-expanded="false"
+                  aria-controls="site-menu"
+                >
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <div class="navbar-menu" id="site-menu">
+                <div class="navbar-end">
+                  <a class="navbar-item is-active" aria-current="page" href="/">
+                    O firmie
+                  </a>
+
+                  <a class="navbar-item" href="/cennik">
+                    Cennik
+                  </a>
+
+                  <a class="navbar-item" href="/grafika">
+                    Grafika i moduły
+                  </a>
+
+                  <a class="navbar-item" href="/kontakt">
+                    Kontakt
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </site-nav>
+        </div>
+        <img alt="Gazetka firmowa - logo" src="/img/gazetkafirmowa-logo.jpg" />
+      </div>
+    </section>
+
+    <main id="page-content" tabindex="-1">
+      <section class="section">
+        <div class="container">
+          <h1 class="title">O firmie</h1>
+
+          <div class="box">
+            <p class="block is-size-5">
+              Gazetka firmowa to bezpłatne czasopismo reklamowe w którym dostosujesz
+              zasięg i wielkość swojej reklamy do potrzeb swojej firmy.
+            </p>
+
+            <p class="block is-size-5">
+              Gazetka jest to zbiorcza broszura reklam która bezpośrednio trafia do
+              Twojego klienta.
+            </p>
+
+            <p class="block is-size-5">
+              Gazetka ukazuje się 4 razy w roku (lato, jesień, zima, wiosna).
+            </p>
+
+            <p class="block is-size-5">
+              Kolportaż wykonywany jest bezpośrednio do skrzynek mieszkańców
+              powiatów Krosna, Jasła, Sanoka, Gorlic, Brzozowa i Rzeszowa.
+            </p>
+
+            <p class="block is-size-5">
+              Gazetka Firmowa jest dostarczana bezpłatnie do domów jednorodzinnych,
+              bloków, firm, instytucji, sklepów oraz biur.
+            </p>
+
+            <p class="block is-size-5">
+              Wszystkie informacje na temat kolportażu oraz zdjęcia zamieszczamy na
+              naszym <a
+                rel="external"
+                href="https://www.facebook.com/Gazetka-Firmowa-119906999852723/?modal=admin_todo_tour"
+                target="_blank">facebooku</a
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pl" data-theme="light">
+  <head>
+    <title>Kontakt</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="/css/site.css" />
+    <script type="module" src="/js/site.js"></script>
+  </head>
+  <body>
+    <section class="hero is-medium">
+      <div class="container">
+        <div class="hero-head">
+          <site-nav>
+            <nav class="navbar" role="navigation" aria-label="main navigation">
+              <div class="navbar-brand">
+                <button
+                  type="button"
+                  class="navbar-burger"
+                  aria-label="menu"
+                  aria-expanded="false"
+                  aria-controls="site-menu"
+                >
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <div class="navbar-menu" id="site-menu">
+                <div class="navbar-end">
+                  <a class="navbar-item" href="/">
+                    O firmie
+                  </a>
+
+                  <a class="navbar-item" href="/cennik">
+                    Cennik
+                  </a>
+
+                  <a class="navbar-item" href="/grafika">
+                    Grafika i moduły
+                  </a>
+
+                  <a class="navbar-item is-active" aria-current="page" href="/kontakt">
+                    Kontakt
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </site-nav>
+        </div>
+        <img alt="Gazetka firmowa - logo" src="/img/gazetkafirmowa-logo.jpg" />
+      </div>
+    </section>
+
+    <main id="page-content" tabindex="-1">
+      <section class="section">
+        <div class="container">
+          <h1 class="title">Kontakt</h1>
+          <status-message>
+            <div class="notification" hidden>
+              <button class="delete" type="button" aria-label="Zamknij komunikat"></button>
+              <span role="status"></span>
+            </div>
+          </status-message>
+          <contact-form class="box">
+            <form action="https://formspree.io/f/xzbybjej" method="post">
+              <div class="field">
+                <label class="label" for="email">E-mail</label>
+                <div class="control">
+                  <input
+                    id="email" aria-describedby="email-error"
+                    class="input"
+                    type="email"
+                    name="email"
+                    placeholder="Adres e-mail"
+                    required
+                  />
+                  <p id="email-error" class="help is-danger"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label" for="message">Wiadomość</label>
+                <div class="control">
+                  <textarea
+                    id="message" aria-describedby="message-error"
+                    class="textarea"
+                    name="message"
+                    placeholder="Treść wiadomości"
+                    required
+                    minlength="10"></textarea>
+                  <p id="message-error" class="help is-danger"></p>
+                </div>
+              </div>
+
+              <div class="control">
+                <button class="button is-link" type="submit">Wyślij</button>
+              </div>
+
+              <input class="is-hidden" name="protection" type="text" tabindex="-1" autocomplete="off" />
+            </form>
+          </contact-form>
+
+          <div class="box">
+            <div class="columns">
+              <div class="column">
+                <p>
+                  tel. 667 386 830, 605 934 454 <br />
+                  38-400 Krosno, ul. Tysiąclecia 14/20 <br />
+                  e-mail: <a href="mailto:gazetkafirmowa@wp.pl"
+                    >gazetkafirmowa@wp.pl</a
+                  >
+                </p>
+              </div>
+              <div class="column">
+                <location-map
+                  latitude="49.69829"
+                  longitude="21.74613"
+                  zoom="17"
+                  tiles="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+                  attribution="© &lt;a href='https://www.openstreetmap.org/copyright'&gt;OpenStreetMap&lt;/a&gt; contributors"
+                  max-zoom="19"
+                >
+                  <div data-map style="height: 500px;"></div>
+                  <template><b>Gazetka firmowa</b><br />Krosno, Tysiąclecia 14/20</template>
+                </location-map>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

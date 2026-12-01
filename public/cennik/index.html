@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pl" data-theme="light">
+  <head>
+    <title>Cennik</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="/css/site.css" />
+    <script type="module" src="/js/site.js"></script>
+  </head>
+  <body>
+    <section class="hero is-medium">
+      <div class="container">
+        <div class="hero-head">
+          <site-nav>
+            <nav class="navbar" role="navigation" aria-label="main navigation">
+              <div class="navbar-brand">
+                <button
+                  type="button"
+                  class="navbar-burger"
+                  aria-label="menu"
+                  aria-expanded="false"
+                  aria-controls="site-menu"
+                >
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <div class="navbar-menu" id="site-menu">
+                <div class="navbar-end">
+                  <a class="navbar-item" href="/">
+                    O firmie
+                  </a>
+
+                  <a class="navbar-item is-active" aria-current="page" href="/cennik">
+                    Cennik
+                  </a>
+
+                  <a class="navbar-item" href="/grafika">
+                    Grafika i moduły
+                  </a>
+
+                  <a class="navbar-item" href="/kontakt">
+                    Kontakt
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </site-nav>
+        </div>
+        <img alt="Gazetka firmowa - logo" src="/img/gazetkafirmowa-logo.jpg" />
+      </div>
+    </section>
+
+    <main id="page-content" tabindex="-1">
+      <section class="section">
+        <div class="container">
+          <h1 class="title">Cennik</h1>
+          <p class="is-size-5 m-5" style="text-align: center;">
+            Cena podana poniżej dotyczy wersji <b>podstawowej 1 modułowej</b>.
+            <br />Jest to <b>jednorazowa</b> opłata za okres jednego wydania (3 miesiące)
+          </p>
+          <table class="table is-fullwidth is-striped is-size-5">
+            <thead>
+              <tr>
+                <th>Zasięg</th>
+                <th>Cena netto</th>
+                <th>Cena brutto</th>
+              </tr>
+            </thead>
+
+            <tfoot>
+              <tr>
+                <td colspan="3" class="is-size-7 has-text-link"
+                  >Prezentowane ceny dotyczą jednego modułu. Na pierwszej stronie
+                  (okładka) cena jest o 25% wyższa.</td
+                >
+              </tr>
+            </tfoot>
+
+            <tbody>
+              <tr>
+                <td>Powiat Krosno</td>
+                <td>159,00 zł</td>
+                <td>195,57 zł</td>
+              </tr>
+
+              <tr>
+                <td>Powiat Jasło</td>
+                <td>159,00 zł</td>
+                <td>195,57 zł</td>
+              </tr>
+
+              <tr>
+                <td>Powiat Brzozów</td>
+                <td>139,00 zł</td>
+                <td>170,97 zł</td>
+              </tr>
+
+              <tr>
+                <td>Powiat Sanok</td>
+                <td>159,00 zł</td>
+                <td>195,57 zł</td>
+              </tr>
+
+              <tr>
+                <td>Powiat Gorlice</td>
+                <td>159,00 zł</td>
+                <td>195,57 zł</td>
+              </tr>
+
+              <tr>
+                <td>Powiat Rzeszów</td>
+                <td>159,00 zł</td>
+                <td>195,57 zł</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

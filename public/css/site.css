@@ -1,0 +1,105 @@
+:root {
+  --site-link-color: #3273dc;
+}
+
+main a:not(.button) {
+  color: var(--site-link-color);
+}
+
+main a:not(.button):hover {
+  color: #363636;
+}
+
+.has-text-link {
+  color: var(--site-link-color) !important;
+}
+
+site-nav a.navbar-item {
+  color: #4a4a4a;
+}
+
+site-nav a.navbar-item:is(:hover, :focus, .is-active) {
+  background-color: #fafafa;
+  color: var(--site-link-color);
+}
+
+@media screen and (min-width: 1024px) {
+  site-nav a.navbar-item.is-active {
+    color: #0a0a0a;
+  }
+
+  site-nav a.navbar-item.is-active:not(:hover, :focus) {
+    background-color: transparent;
+  }
+}
+
+.button.is-link {
+  background-color: var(--site-link-color);
+  border-color: transparent;
+  color: #fff;
+}
+
+.button.is-link:hover {
+  background-color: #276cda;
+}
+
+.button.is-link:active {
+  background-color: #2366d1;
+}
+
+.button.is-link:focus-visible {
+  outline-color: var(--site-link-color);
+}
+
+.hero .container > img {
+  box-shadow: 5px 5px 10px #000;
+}
+
+site-nav,
+contact-form,
+status-message,
+location-map {
+  display: block;
+}
+
+site-nav button.navbar-burger {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+status-message:not(:last-child) .notification {
+  margin-bottom: 1.5rem;
+}
+
+status-message .notification[hidden] {
+  display: none;
+}
+
+.modules {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 20vh 40vh;
+  grid-template-rows: 15vh 30vh 15vh;
+}
+.three {
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+
+.modules div {
+  color: white;
+  font-weight: 700;
+  margin: 0.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 5px;
+  box-shadow: 5px 5px 10px #000;
+  background-image: linear-gradient(#d61f11, #981f1d);
+}
+
+image-preview .modal-content {
+  width: auto;
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pl" data-theme="light">
+  <head>
+    <title>Grafika i moduły</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="/css/site.css" />
+    <script type="module" src="/js/site.js"></script>
+  </head>
+  <body>
+    <section class="hero is-medium">
+      <div class="container">
+        <div class="hero-head">
+          <site-nav>
+            <nav class="navbar" role="navigation" aria-label="main navigation">
+              <div class="navbar-brand">
+                <button
+                  type="button"
+                  class="navbar-burger"
+                  aria-label="menu"
+                  aria-expanded="false"
+                  aria-controls="site-menu"
+                >
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                  <span aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <div class="navbar-menu" id="site-menu">
+                <div class="navbar-end">
+                  <a class="navbar-item" href="/">
+                    O firmie
+                  </a>
+
+                  <a class="navbar-item" href="/cennik">
+                    Cennik
+                  </a>
+
+                  <a class="navbar-item is-active" aria-current="page" href="/grafika">
+                    Grafika i moduły
+                  </a>
+
+                  <a class="navbar-item" href="/kontakt">
+                    Kontakt
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </site-nav>
+        </div>
+        <img alt="Gazetka firmowa - logo" src="/img/gazetkafirmowa-logo.jpg" />
+      </div>
+    </section>
+
+    <main id="page-content" tabindex="-1">
+      <section class="section">
+        <div class="container">
+          <h1 class="title">Grafika i moduły</h1>
+
+          <p class="block is-size-5">
+            W cenie reklamy nasz grafik tworzy dla Państwa efektowne i rzucające się
+            w oko grafiki które wysyła do akceptacji na maila.<br />
+            Poniżej dostępne moduły wraz z wymiarami:
+          </p>
+
+          <div class="block">
+            <div class="modules">
+              <div>1 moduł<br />7x5 cm</div>
+
+              <div>2 moduły (poziom)<br />14x5 cm</div>
+
+              <div>2 moduły (pion)<br />7x10 cm</div>
+
+              <div>4 moduły<br />14x10 cm</div>
+
+              <div class="three">3 moduły<br />21x5 cm</div>
+            </div>
+          </div>
+          <image-preview>
+            <a class="anchor" data-preview-open href="/img/example.jpg">Kliknij aby zobaczyć przykładową stronę gazetki</a>
+            <div class="modal" role="dialog" aria-modal="true" aria-label="Przykładowa strona gazetki" tabindex="-1">
+              <div class="modal-background"></div>
+              <div class="modal-content">
+                <img src="/img/example.jpg" alt="przykładowa strona" />
+              </div>
+            </div>
+          </image-preview>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
